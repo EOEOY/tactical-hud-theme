@@ -1,8 +1,10 @@
 # Tactical HUD Theme Sample
 
-[中文](README_CN.md) | English
+[中文](README.md) | English
 
 This is the official sample of DiceFrame's **v3 full theme contract**. Unlike `paper-theme`, which only sets CSS custom properties, it demonstrates how a theme uses the `theme.style` permission to ship a real stylesheet and packaged assets for a game-style interface beyond the built-in skins.
+
+> Requires DiceFrame **4.0.0** or newer (v3 full theme contract).
 
 ## Capabilities
 
